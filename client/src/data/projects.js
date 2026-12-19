@@ -13,6 +13,27 @@
 
 const projects = [
   {
+    slug: 'lifebeyondjee',
+    title: 'LifeBeyondJEE',
+    category: 'Products',
+    summary: 'Free student-led NSET preparation and college guidance',
+    description:
+      'I founded LifeBeyondJEE to help students and parents navigate college admissions beyond JEE. It brings together verified NSET syllabus and admission guides, free educational resources, original practice questions, fee calculators and optional one-to-one mentoring.',
+    details:
+      'The platform is statically generated for speed and search accessibility, with responsive layouts, source-linked educational content and clearly disclosed referral offers. The free resource hub curates mathematics, logical reasoning and interview material from original creators, alongside independent worked examples.',
+    tags: ['React', 'TypeScript', 'Education'],
+    role: 'Founder & developer',
+    timeline: 'Dec 2026 – Present',
+    tools: ['React', 'TypeScript', 'Vercel'],
+    liveUrl: 'https://lifebeyondjee.in/',
+    githubUrl: null,
+    showLiveOnCard: true,
+    images: [
+      { src: 'lifebeyondjee.webp', fit: 'contain', bg: '#F8F8F3' },
+      { src: 'lifebeyondjee-resources.webp', fit: 'contain', bg: '#F8F8F3' },
+    ],
+  },
+  {
     slug: 'coderecall',
     title: 'CodeRecall',
     category: 'Products',

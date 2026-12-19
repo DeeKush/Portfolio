@@ -41,6 +41,11 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
           ))}
         </ul>
       )}
+      {project.showLiveOnCard && project.liveUrl && (
+        <a className="project-card__live" href={project.liveUrl}>
+          Visit {title} <ArrowUpRight size={16} aria-hidden="true" />
+        </a>
+      )}
     </article>
   );
 }
