@@ -78,6 +78,14 @@ function Detail({ project }) {
             )}
             {!githubUrl && codeNote && <span className="detail__code-note">{codeNote}</span>}
           </div>
+          {project.resourceLinks?.length > 0 && (
+            <section className="detail__resources" data-detail-fade>
+              <h2>Free student resources</h2>
+              <ul>
+                {project.resourceLinks.map(({label, href}) => <li key={href}><a href={href}>{label}</a></li>)}
+              </ul>
+            </section>
+          )}
         </div>
 
         <dl className="detail__meta" data-detail-fade>

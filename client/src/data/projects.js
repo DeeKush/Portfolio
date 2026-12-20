@@ -27,6 +27,11 @@ const projects = [
     tools: ['React', 'TypeScript', 'Vercel'],
     liveUrl: 'https://lifebeyondjee.in/',
     githubUrl: null,
+    resourceLinks: [
+      { label: 'Free NSET preparation resources', href: 'https://lifebeyondjee.in/nset-preparation-resources' },
+      { label: 'College cost calculator', href: 'https://lifebeyondjee.in/tools/college-cost-calculator' },
+      { label: 'College ROI calculator', href: 'https://lifebeyondjee.in/tools/college-roi-calculator' },
+    ],
     showLiveOnCard: true,
     images: [
       { src: 'lifebeyondjee.webp', fit: 'contain', bg: '#F8F8F3' },
